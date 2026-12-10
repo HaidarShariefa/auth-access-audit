@@ -18,7 +18,7 @@ These are real trade-offs or things the code cannot prove. They are left in on p
 | AUTH-08 | Low | Someone from a wide set of addresses can still use up an account's failed-login budget (50 per 15 minutes) and lock the owner out for a while. This is the usual cost of any lockout. The tight limit is per account and address together, so one stranger cannot do it alone |
 | AUTH-09 | Low / NEEDS MANUAL CHECK | A new reset request replaces the pending one. No email verification. The mailer is not in the repo, so the reset link (fixed base URL, not the Host header) cannot be checked |
 | AUTH-07 / AUTH-08 | NEEDS MANUAL CHECK | HTTPS and the `TRUST_PROXY` setting depend on deployment. Wrong proxy settings break every per-IP limit |
-| AUTH-06 | Low (hardening) | No MFA for admins. There is no way to create an admin in the app itself |
+| AUTH-06 | Low (hardening) | No MFA for admins, and no check against breached or common passwords. There is no way to create an admin in the app itself |
 | AUTH-10 | NOT APPLICABLE | No database, so no row-level rules. The checks are in the code |
 | Other | Low | In-memory storage: restart signs everyone out and it does not scale to several servers |
 

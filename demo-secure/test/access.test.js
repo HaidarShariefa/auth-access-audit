@@ -158,7 +158,7 @@ test("two signups for the same email at the same moment make only one account", 
   assert.deepStrictEqual(results.map((r) => r.status).sort(), [201, 409]);
 });
 
-test("failed logins are limited per account and address together, so a stranger elsewhere cannot lock the owner out", async () => {
+test("failed logins are counted per account and address together, plus a wider account-wide limit", async () => {
   _clearLimits();
   await call("POST", "/api/signup", { body: { email: "nina@shop.test", password: "correct-horse-battery", displayName: "nina" } });
   // All test requests come from one address, so the pair limit trips here. A request from another address
