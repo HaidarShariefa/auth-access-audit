@@ -26,4 +26,4 @@ Audits vary from run to run. One run may rate the lockout item Medium and anothe
 
 ## Fixed after earlier audit runs
 
-A login limit that parallel requests could get past, two signups for the same email at the same time, a crash on errors thrown inside async handlers, tokens that outlived a restart, a signup flood, reset-token deletion by wrong guesses from others, default scrypt cost, unbounded rate-limit maps, a wrong status for oversize bodies, and unbounded orders.
+A login limit that parallel requests could get past, two signups for the same email at the same time, a crash on errors thrown inside async handlers, tokens that outlived a restart, a signup flood, reset-token deletion by wrong guesses from others, default scrypt cost, unbounded rate-limit maps, a wrong status for oversize bodies, and unbounded orders, and an older Express release whose dependencies (body-parser, qs, path-to-regexp) had published advisories.
