@@ -128,6 +128,8 @@ AUTH-01 also produces a table of every route with its intended and actual access
 
 [demo/](demo/) is a small fake shop with planted authentication and access-control bugs. You do not have to run it, because the audit reads the code. Open the folder, start your agent there, paste the prompt, then compare with [demo/EXPECTED_FINDINGS.md](demo/EXPECTED_FINDINGS.md).
 
+Then try [demo-secure/](demo-secure/), the fixed version of the same API. A good audit finds no Critical or High issue and does not invent one. It will still report a few honest Low items and manual checks. See [demo-secure/EXPECTED_RESULTS.md](demo-secure/EXPECTED_RESULTS.md).
+
 ## After the report: fix, one issue at a time
 
 Paste [prompts/fix.md](prompts/fix.md). It fixes one issue per round, shows the diff, adds a test that proves the attack no longer works, and never commits for you. Say "next" after each fix.
