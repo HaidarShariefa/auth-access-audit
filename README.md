@@ -152,7 +152,7 @@ Then run `/auth-access-audit` inside your project.
 
 ## Part of a series
 
-Other prompts in the series: [secrets-audit](https://github.com/HaidarShariefa/secrets-audit), [ai-app-audit](https://github.com/HaidarShariefa/ai-app-audit), and the hub [security-audit-prompts](https://github.com/HaidarShariefa/security-audit-prompts).
+Other prompts in the series: [secrets-audit](https://github.com/HaidarShariefa/secrets-audit), [ai-app-audit](https://github.com/HaidarShariefa/ai-app-audit), [supply-chain-audit](https://github.com/HaidarShariefa/supply-chain-audit), [injection-audit](https://github.com/HaidarShariefa/injection-audit), and the hub [security-audit-prompts](https://github.com/HaidarShariefa/security-audit-prompts).
 
 ## Contributing
 
