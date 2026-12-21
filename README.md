@@ -4,6 +4,31 @@ A copy-paste prompt that makes your AI coding agent audit who can log in, and wh
 
 Works with Claude Code, Codex, Cursor, Copilot agent mode, or any coding agent that can read your repo. Report only: it changes nothing until you approve.
 
+## بالعربي: كيف تستعمله
+
+<div dir="rtl">
+
+هيدا prompt جاهز بيخلّي الـ AI agent يفتّش بمشروعك إنت: مين بيقدر يفوت، ومين بيقدر يشوف أو يغيّر شي مش إله.
+
+1. اعمل commit لشغلك.
+2. افتح مجلد مشروعك بالـ terminal وشغّل الـ agent تبعك (Claude Code أو Codex أو Cursor).
+3. انسخ الـ prompt من قسم [The prompt](#the-prompt) هون تحت، والصقه.
+4. اقرا التقرير. ما بيغيّر شي بمشروعك قبل ما توافق.
+
+إذا بدك التقرير بالعربي، زيد هالسطر بآخر الـ prompt:
+
+</div>
+
+```
+Write the report in Arabic. Keep code, file names and technical terms in English.
+```
+
+<div dir="rtl">
+
+انتبه: الـ AI ممكن يفوّت أشيا أو يغلط، فاعتبر التقرير أول فحص مش شهادة أمان. وشغّله بس على مشروع إلك أو معك إذن تفحصه.
+
+</div>
+
 ## What it checks
 
 | ID | Check |
