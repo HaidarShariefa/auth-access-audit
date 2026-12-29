@@ -177,6 +177,8 @@ Then run `/auth-access-audit` inside your project.
 
 ## Part of a series
 
+- [business-logic-audit](https://github.com/HaidarShariefa/business-logic-audit): paying less than the price, reusing coupons, fake payments and other business-logic bugs
+
 More prompts in this series are coming.
 
 ## Contributing
